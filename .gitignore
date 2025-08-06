@@ -1,0 +1,482 @@
+# 🚫 Git 무시 파일
+## .gitignore for Quantum Neural Network Visualization Project
+
+[![Git Ignore](https://img.shields.io/badge/Git-Ignore-orange.svg)](https://github.com/h2aler/quantum-neural-viz)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
+[![Status: Active](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://github.com/h2aler/quantum-neural-viz)
+
+<div align="center">
+
+![Git Ignore](https://img.shields.io/badge/Git-Ignore-orange?style=for-the-badge&logo=git)
+![Proprietary Protection](https://img.shields.io/badge/Proprietary-Protection-red?style=for-the-badge&logo=lock)
+
+**🚫 양자 신경망 시각화 프로젝트 - Git 무시 파일**
+
+[🏠 메인 페이지](README.md) • [📖 상세 문서](양자_신경망_시각화_프로젝트.md) • [🔧 라이센스](LICENSE)
+
+</div>
+
+---
+
+## 📋 개요
+
+이 `.gitignore` 파일은 **양자 신경망 시각화 프로젝트**의 보안과 무결성을 보호하기 위해 설계되었습니다. 독점 소프트웨어의 핵심 알고리즘과 민감한 데이터를 Git 저장소에서 제외합니다.
+
+### 🎯 목적
+
+- **🔒 보안 강화**: 민감한 정보 보호
+- **📦 저장소 정리**: 불필요한 파일 제외
+- **⚡ 성능 최적화**: 빌드 파일 및 캐시 제외
+- **🛡️ 지적재산권 보호**: 독점 코드 보호
+
+---
+
+## 🚫 무시되는 파일 및 디렉토리
+
+### 💻 운영체제 파일
+
+```gitignore
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+```
+
+### 🛠️ 개발 도구 파일
+
+```gitignore
+# IDE 및 편집기
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# 임시 파일
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+```
+
+### 📦 패키지 관리자
+
+```gitignore
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+```
+
+### 🏗️ 빌드 파일
+
+```gitignore
+# 빌드 결과물
+dist/
+build/
+*.min.js
+*.min.css
+*.bundle.js
+*.bundle.css
+
+# 압축 파일
+*.zip
+*.tar.gz
+*.rar
+*.7z
+```
+
+### 🔐 환경 설정 파일
+
+```gitignore
+# 환경 변수
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 설정 파일
+config.local.js
+settings.local.json
+secrets.json
+credentials.json
+```
+
+### 🧪 테스트 파일
+
+```gitignore
+# 테스트 결과
+coverage/
+.nyc_output/
+test-results/
+junit.xml
+
+# 문서 생성
+docs/_build/
+site/
+```
+
+---
+
+## 🔒 독점 소프트웨어 보호
+
+### 🚫 핵심 알고리즘 보호
+
+```gitignore
+# 독점 알고리즘
+proprietary-code/
+quantum-algorithms/
+neural-network-models/
+ai-artwork/
+simulation-data/
+
+# 소스 맵 및 미니파이되지 않은 소스
+source-maps/
+unminified-sources/
+development-versions/
+quantum-neural-viz/
+quantum-simulation/
+ai-art-system/
+```
+
+### 🏢 기업 보안
+
+```gitignore
+# 기업 설정
+enterprise-config/
+corporate-settings/
+internal-docs/
+confidential-data/
+
+# 법적 문서
+legal-documents/
+compliance-reports/
+audit-trails/
+regulatory-files/
+```
+
+### 📄 지적재산권 보호
+
+```gitignore
+# 저작권 보호
+copyright-notices/
+intellectual-property/
+trade-secrets/
+proprietary-algorithms/
+```
+
+---
+
+## 📊 성능 최적화
+
+### 🎯 성능 모니터링 데이터
+
+```gitignore
+# 성능 로그
+performance-logs/
+debug-data/
+memory-dumps/
+performance-metrics/
+benchmark-results/
+speed-tests/
+
+# 메모리 분석
+memory-dumps/
+heap-snapshots/
+garbage-collection-logs/
+```
+
+### 🌐 네트워크 및 웹
+
+```gitignore
+# 네트워크 로그
+network-logs/
+request-logs/
+response-logs/
+
+# 웹 파일
+*.webp
+*.webm
+*.webmanifest
+
+# PWA 관련
+sw.js
+workbox-*.js
+manifest.json
+sw-cache/
+workbox-cache/
+```
+
+---
+
+## 🎨 미디어 파일
+
+### 🖼️ 이미지 및 그래픽
+
+```gitignore
+# 대용량 이미지
+*.psd
+*.ai
+*.eps
+*.tiff
+*.bmp
+
+# 압축 이미지
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.svg
+```
+
+### 🎵 오디오 및 비디오
+
+```gitignore
+# 오디오 파일
+*.wav
+*.mp3
+*.ogg
+*.aac
+*.flac
+
+# 비디오 파일
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.mkv
+```
+
+---
+
+## 🔍 분석 및 모니터링
+
+### 📈 분석 데이터
+
+```gitignore
+# 분석 결과
+analytics/
+metrics/
+telemetry/
+user-analytics/
+performance-analytics/
+
+# 사용자 데이터
+user-preferences/
+user-config/
+personal-settings/
+user-saves/
+auto-saves/
+manual-saves/
+```
+
+### 🐛 디버깅 정보
+
+```gitignore
+# 디버그 정보
+debug-info/
+crash-dumps/
+error-reports/
+debug-logs/
+error-logs/
+access-logs/
+system-logs/
+```
+
+---
+
+## 🛡️ 보안 및 검증
+
+### 🔐 보안 관련
+
+```gitignore
+# 보안 파일
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.keystore
+
+# 보안 스캔
+security-scan/
+vulnerability-reports/
+penetration-test-results/
+
+# 라이센스 검증
+license-checks/
+authentication-tokens/
+validation-codes/
+```
+
+### 💾 데이터베이스
+
+```gitignore
+# 데이터베이스 파일
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+
+# 백업 및 복구
+*.backup
+*.restore
+*.recovery
+backup/
+backups/
+```
+
+---
+
+## 🔧 개발 도구
+
+### 📊 프로파일링
+
+```gitignore
+# 프로파일링 데이터
+*.cpuprofile
+*.heapprofile
+*.trace
+
+# 브라우저 개발자 도구
+*.har
+*.hprof
+```
+
+### 🧪 테스트 환경
+
+```gitignore
+# 테스트 환경
+test-files/
+test-data/
+mock-data/
+fixtures/
+
+# 임시 디렉토리
+temp/
+tmp/
+.tmp/
+```
+
+---
+
+## 📋 사용법
+
+### 🔧 적용 방법
+
+1. **📁 프로젝트 루트에 배치**
+   ```bash
+   # 프로젝트 루트 디렉토리에 .gitignore 파일 배치
+   cp .gitignore /path/to/your/project/
+   ```
+
+2. **🔄 Git 캐시 정리**
+   ```bash
+   # 이미 추적 중인 파일 제거
+   git rm -r --cached .
+   git add .
+   git commit -m "Update .gitignore"
+   ```
+
+3. **✅ 확인**
+   ```bash
+   # 무시되는 파일 확인
+   git status --ignored
+   ```
+
+### 🎯 커스터마이징
+
+프로젝트 특성에 맞게 다음 섹션을 수정하세요:
+
+```gitignore
+# 프로젝트별 설정
+project-specific/
+custom-config/
+local-settings/
+```
+
+---
+
+## ⚠️ 주의사항
+
+### 🚨 중요 고려사항
+
+- **🔒 보안**: 민감한 정보가 포함된 파일은 반드시 제외
+- **📦 크기**: 대용량 파일은 저장소 크기 증가 방지
+- **⚡ 성능**: 빌드 파일 및 캐시는 성능 저하 방지
+- **🛡️ 라이센스**: 독점 코드 보호 필수
+
+### 📋 정기 검토
+
+- **📅 월별 검토**: 새로운 파일 유형 추가 확인
+- **🔍 보안 점검**: 민감한 정보 노출 여부 확인
+- **📊 성능 모니터링**: 저장소 크기 및 성능 영향 확인
+
+---
+
+## 📞 지원
+
+### 💬 문의 및 피드백
+
+- **🐛 문제 신고**: [Issues](https://github.com/h2aler/quantum-neural-viz/issues)
+- **💡 개선 제안**: [Discussions](https://github.com/h2aler/quantum-neural-viz/discussions)
+- **📧 이메일**: [max30105@gmail.com](mailto:max30105@gmail.com)
+
+---
+
+<div align="center">
+
+**🚫 이 파일은 프로젝트 보안을 위해 필수적입니다**
+
+[![Git Ignore](https://img.shields.io/badge/Git-Ignore-orange.svg)](https://github.com/h2aler/quantum-neural-viz)
+[![Proprietary Protection](https://img.shields.io/badge/Proprietary-Protection-red.svg)](LICENSE)
+
+**© 2025 h2aler. All rights reserved.**
+
+</div> 
